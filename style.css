@@ -1,0 +1,77 @@
+body{
+    font-family:Arial;
+    background:#938D79;
+}
+#app{
+    width:800px;
+    margin:auto;
+    background:#baad57;
+    padding:20px;
+}
+form input, form select{
+    padding:8px;
+    margin:5px;
+}
+.places{
+    display:flex;
+    gap:10px;
+    margin:10px 0;
+}
+.place{
+    width:40px;
+    padding:10px;
+    text-align:center;
+}
+.free{background:#8fbc8f;}
+.busy{background:#cd5c5c;color:white;}
+.error{color:rgb(152, 26, 26);}
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+td,th{
+    border:1px solid #938D79;
+    padding:8px;
+}
+
+.parking-card {
+  background-color: #938D79 !important;
+  color: #968f8f;
+}
+
+
+.parking-card h5 {
+  color: #fff;
+}
+
+
+.parking-card label {
+  color: #f1f1f1;
+}
+
+
+.parking-card table {
+  color: #5a5151;
+ 
+  
+}
+
+
+.parking-card thead {
+  background-color: rgba(228, 215, 141, 0.2);
+}
+
+
+.parking-card .form-control,
+.parking-card .form-select {
+  background-color: #ffff;
+  color: #514e4e;
+}
+.btn-btn{
+    background: #938787;
+}
+.table thead th {
+  color: #807b7b !important;
+}
+
+
